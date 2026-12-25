@@ -14,6 +14,9 @@ export function SiteHeader() {
 
   return (
     <>
+      <a href="#main-content" className="sr-only z-[100] rounded-md bg-[#f7f1e7] px-4 py-3 text-[#302016] focus:not-sr-only focus:fixed focus:right-4 focus:top-4">
+        رفتن به محتوای اصلی
+      </a>
       <div className="bg-[#302016] text-[#f7f1e7]">
         <p className="mx-auto max-w-7xl px-4 py-2 text-center text-[11px] tracking-wide sm:text-xs">
           از باغ‌های سهرورد تا خانه‌های ایران
