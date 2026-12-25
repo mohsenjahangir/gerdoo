@@ -4,14 +4,16 @@ import { BenefitsSection, HeroSection, ProductsSection, QualitySection, StorySec
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-[#faf8f3] text-[#352719]">
+    <>
       <SiteHeader />
-      <HeroSection />
-      <BenefitsSection />
-      <ProductsSection />
-      <QualitySection />
-      <StorySection />
+      <main id="main-content" className="min-h-screen bg-[#faf8f3] text-[#352719]">
+        <HeroSection />
+        <BenefitsSection />
+        <ProductsSection />
+        <QualitySection />
+        <StorySection />
+      </main>
       <SiteFooter />
-    </main>
+    </>
   );
 }
