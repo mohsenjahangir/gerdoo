@@ -1,4 +1,6 @@
-import { BenefitsSection, HeroSection, ProductsSection, QualitySection, SiteFooter, SiteHeader, StorySection } from "@/components/home-sections";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
+import { BenefitsSection, HeroSection, ProductsSection, QualitySection, StorySection } from "@/components/home-sections";
 
 export default function Home() {
   return (
