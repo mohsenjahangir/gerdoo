@@ -16,29 +16,6 @@ const benefits = [
   ["⚖", "وزن دلخواه", "درخواست وزن متناسب با نیاز شما"],
 ];
 
-export function SiteHeader() {
-  const [open, setOpen] = useState(false);
-  return (
-    <>
-      <div className="bg-[#302016] px-4 py-2 text-center text-xs text-[#f7f1e7]">از باغ‌های سهرورد تا خانه‌های ایران</div>
-      <header className="sticky top-0 z-40 border-b border-[#e9e1d4] bg-[#faf8f3]/95 backdrop-blur">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
-          <a href="#top" className="flex items-center gap-3" aria-label="GERDOO صفحه اصلی">
-            <span className="flex h-11 w-11 items-center justify-center rounded-full bg-[#55351f] text-2xl text-white">G</span>
-            <span><span className="block text-xl font-black tracking-[.16em] text-[#55351f]">GERDOO</span><span className="block text-[10px] text-[#8a765f]">گردو | اصالت سهرورد</span></span>
-          </a>
-          <nav className="hidden items-center gap-8 text-sm md:flex">
-            <a href="#products" className="hover:text-[#8b6239]">محصولات</a><a href="#quality" className="hover:text-[#8b6239]">درجه‌بندی</a><a href="#story" className="hover:text-[#8b6239]">داستان ما</a><a href="#contact" className="hover:text-[#8b6239]">ارتباط</a>
-          </nav>
-          <a href="#products" className="hidden rounded-full bg-[#55351f] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#735033] sm:inline-flex">مشاهده محصولات</a>
-          <button type="button" className="rounded-lg border border-[#dfd4c3] px-3 py-2 text-sm md:hidden" aria-expanded={open} aria-label="باز کردن منو" onClick={() => setOpen(!open)}>{open ? "بستن" : "منو"}</button>
-        </div>
-        {open && <nav className="grid gap-1 border-t border-[#e9e1d4] px-5 py-3 text-sm md:hidden"><a className="py-2" href="#products" onClick={() => setOpen(false)}>محصولات</a><a className="py-2" href="#quality" onClick={() => setOpen(false)}>درجه‌بندی</a><a className="py-2" href="#story" onClick={() => setOpen(false)}>داستان ما</a><a className="py-2" href="#contact" onClick={() => setOpen(false)}>ارتباط با ما</a></nav>}
-      </header>
-    </>
-  );
-}
-
 export function HeroSection() {
   return <section id="top" className="relative overflow-hidden">
     <div className="absolute -left-24 top-8 h-80 w-80 rounded-full bg-[#e8ddc8]/50 blur-3xl" />
@@ -81,8 +58,4 @@ export function QualitySection() {
 
 export function StorySection() {
   return <section id="story" className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 md:grid-cols-2 md:py-24"><div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#e9e0d0] to-[#c9b18d]"><div className="absolute inset-6 rounded-full border border-[#55351f]/20"/><span className="text-8xl text-[#55351f]">♧</span><span className="absolute bottom-7 text-xs font-bold tracking-[.2em] text-[#55351f]">SAHRORD · ZANJAN</span></div><div><span className="text-[10px] font-bold tracking-[.25em] text-[#98764c]">OUR STORY</span><h2 className="mt-3 text-3xl font-black leading-relaxed">داستان ما از سهرورد آغاز می‌شود</h2><p className="mt-5 text-sm leading-9 text-[#796d5e]">GERDOO از علاقه به محصول باکیفیت و اصالت یک منطقه شکل گرفته است. ما محصولات باغ خودمان را در کنار محصولات منتخب باغداران سهرورد عرضه می‌کنیم؛ با تمرکز بر تازگی، شفافیت در کیفیت و احترام به مشتری.</p><p className="mt-4 text-sm font-bold text-[#806342]">از باغ‌های سهرورد تا خانه‌های ایران.</p></div></section>;
-}
-
-export function SiteFooter() {
-  return <footer id="contact" className="bg-[#302016] px-5 py-12 text-[#f7f1e7]"><div className="mx-auto grid max-w-7xl gap-9 md:grid-cols-3"><div><div className="text-2xl font-black tracking-[.2em]">GERDOO</div><p className="mt-4 max-w-xs text-sm leading-8 text-[#c9bba7]">گردو و مغز گردو با اصالت سهرورد؛ برای سراسر ایران.</p></div><div><h2 className="font-bold">دسترسی سریع</h2><div className="mt-4 flex flex-col gap-3 text-sm text-[#c9bba7]"><a href="#products">محصولات</a><a href="#story">داستان ما</a><a href="#quality">درجه‌بندی کیفیت</a></div></div><div><h2 className="font-bold">ارتباط با ما</h2><p className="mt-4 text-sm leading-8 text-[#c9bba7]">سهرورد، استان زنجان<br/>راه‌های ارتباطی و ثبت سفارش به‌زودی فعال می‌شوند.</p></div></div><div className="mx-auto mt-10 max-w-7xl border-t border-white/15 pt-5 text-center text-xs text-[#aFA08c]">© GERDOO — تمامی حقوق محفوظ است.</div></footer>;
 }
